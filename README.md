@@ -11,7 +11,7 @@
 ## 目錄結構
 
 ```
-member-system/
+HermesHub/
 ├── public/                     # Web Root（Apache/Nginx 指向此處）
 │   ├── index.php               # Front Controller（所有請求入口）
 │   ├── .htaccess               # URL Rewrite
